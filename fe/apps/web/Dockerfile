@@ -41,8 +41,15 @@ ARG NEXT_PUBLIC_GOOGLE_MAP_ID
 ENV NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL
 ENV NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=$NEXT_PUBLIC_GOOGLE_MAPS_API_KEY
 ENV NEXT_PUBLIC_GOOGLE_MAP_ID=$NEXT_PUBLIC_GOOGLE_MAP_ID
+# Optional: without it (or empty) the production build uses https://time-flux.com
+ARG NEXT_PUBLIC_APP_URL
+ENV NEXT_PUBLIC_APP_URL=$NEXT_PUBLIC_APP_URL
 
 RUN npm run build -w apps/web
+
+# Fail the image build if the sitemap, robots.txt or page metadata point at
+# localhost or a non-https address
+RUN node apps/web/scripts/check-site-urls.mjs apps/web/.next
 
 # ============================================
 # Stage 3: Production image
