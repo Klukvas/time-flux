@@ -17,6 +17,7 @@ const TRANSLATION_GROUPS: readonly string[][] = [
   ['build-life-chapters', 'rozdily-zhyttya'],
   ['digital-journaling-vs-paper', 'tsyfrovyi-chy-paperovyi-shchodennyk'],
   ['year-in-review-guide', 'richnyj-pidsumok'],
+  ['best-journal-app-2027', 'naikrashchyi-dodatok-dlia-shchodennyka-2027'],
 ];
 
 export function getTranslatedSlugs(slug: string): string[] {

@@ -38,6 +38,8 @@ Here's what actually works for most people:
 
 The app gives you the data. The paper gives you the depth. Together, they cover everything.
 
+Not sure which app to use for the daily part? We compared six of them in [Best Journal App 2027](/blog/best-journal-app-2027).
+
 ## Why LifeSpan Fits the Digital Side
 
 LifeSpan isn't trying to replace your notebook. It's built for the things digital does best: mood tracking over time, organizing life into chapters, surfacing patterns you'd never notice on your own, and keeping everything searchable and visual.
